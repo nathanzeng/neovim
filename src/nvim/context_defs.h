@@ -28,6 +28,8 @@ typedef struct {
   int64_t count1;         ///< v:count1
   int64_t prevcount;      ///< v:prevcount
   handle_T buf;      ///< Current buffer handle.
+  // TODO(nathan): description
+  Dict windows;
   String regs;       ///< Registers (shada msgpack string).
   String jumps;      ///< Jumplist (shada msgpack string).
   String bufs;       ///< Buffer list (shada msgpack string).
